@@ -1,4 +1,3 @@
-## SDMX-ML 3.0 Samples Catalogue
 ### Structures
 Codelist	
 * Simple enumerated code list
